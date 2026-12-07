@@ -615,7 +615,7 @@ fields:
   - note: |      
        In the box below, list the law, statute, court rule, or legal doctrine that allows you to file an appeal before the case is final. 
 
-        Examples: {G.L. c. 231, § 118} or the {doctrine of present execution}. 
+        Examples: {Reported question of law} or the {doctrine of present execution}. 
     show if: 
       variable: appeal_from_final_judgment
       is: False
@@ -625,7 +625,7 @@ fields:
       variable: appeal_from_final_judgment
       is: False
 terms: 
-  G.L. c. 231, § 118: |
+  Reported question of law: |
     G.L. c. 231, § 118 (first paragraph) is a Massachusetts statute that allows a party to seek review of certain interlocutory (non-final) orders issued by a trial court judge.
   doctrine of present execution: |
     The doctrine of present execution is a principle in Massachusetts that allows someone to appeal certain interlocutory orders immediately, even though the case is not finished.
@@ -793,8 +793,7 @@ id: signature fields
 question: |
   Sign your name
 subquestion: |
-  By signing your name, you agree to
-  our terms and conditions.
+  By drawing your signature below, you are signing this Civil Docketing Statement as the person filing it with the Appeals Court.
 signature: users[0].signature
 ---
 # # Helper variable for templates + review screen: one "appellant name" to print everywhere
